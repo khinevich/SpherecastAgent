@@ -1,4 +1,4 @@
-# # Spherecast Agent — AI Supply Chain Co-Pilot
+# Spherecast Agent — AI Supply Chain Co-Pilot
 
 > TUM.ai × Spherecast Hackathon 2026 challenge
 

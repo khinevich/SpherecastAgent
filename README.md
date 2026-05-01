@@ -2,7 +2,7 @@
 
 > TUM.ai × Spherecast Hackathon 2026
 
-<video src="SpherecastAgent_Screencast.mov" controls width="100%"></video>
+<video src="SpherecastAgent_Screencast.mp4" controls width="100%"></video>
 
 ---
 

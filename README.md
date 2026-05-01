@@ -1,6 +1,8 @@
-# wAgent — AI Supply Chain Co-Pilot
+# # Spherecast Agent — AI Supply Chain Co-Pilot
 
-> TUM.ai × Spherecast Hackathon 2026
+> TUM.ai × Spherecast Hackathon 2026 challenge
+
+🎬 **[Watch demo video](https://github.com/khinevich/SpherecastAgent/blob/main/SpherecastAgent_Screencast.mp4)**
 
 ---
 
@@ -62,8 +64,8 @@ An analyst can ask Agnes: *"What can replace soy lecithin in product X?"* — an
 | R4 | Infer the compliance bar a substitute must meet | ✅ Done |
 | R5 | Score substitutes with explainable reasoning | ✅ Done |
 | R6 | Preserve evidence trails | ✅ Done |
-| R7 | Surface fragmentation across the portfolio | ✅ Done |
-| R8 | Generate consolidated sourcing proposals | ⚠️ Partial |
+| R7 | Surface fragmentation across the portfolio | 🔲 Data ready |
+| R8 | Generate consolidated sourcing proposals | 🔜 Future work |
 | R9 | Conversational reasoning interface | ✅ Done |
 
 **R1 — Ingest:** All 61-company BOM and supplier data loaded into a structured database on startup.
@@ -78,9 +80,9 @@ An analyst can ask Agnes: *"What can replace soy lecithin in product X?"* — an
 
 **R6 — Evidence trails:** Every property carries provenance: where it came from, the URL, and confidence level.
 
-**R7 — Fragmentation:** System answers "which companies buy the same ingredient from different suppliers?" in a single query — the input signal for consolidation decisions.
+**R7 — Fragmentation:** Data layer ready. System can answer "which companies buy the same ingredient from different suppliers?" in a single query. Not yet surfaced as a dedicated UI feature.
 
-**R8 — Proposals:** Database schema, API contract, and data models fully defined. The agent that generates and writes proposals was not completed within the hackathon time constraint.
+**R8 — Proposals:** Future work. Database schema, API contract, and data models fully defined. The agent that generates and writes proposals is the remaining piece.
 
 **R9 — Conversational interface:** Agnes is an autonomous chat agent. It decides which tools to call based on the analyst's question — no scripted flows. It surfaces its reasoning trace so the analyst sees which data sources were consulted.
 
